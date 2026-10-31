@@ -1,5 +1,5 @@
 {
-  "updated": "2026-10-08",
+  "updated": "2026-10-31",
   "nights": [
     {
       "id": "2026-10-31-negroni-night",
@@ -202,19 +202,13 @@
           "sweetSour": 7
         },
         {
-          "id": "chocolate-negroni",
-          "name": "Chocolate Negroni",
-          "description": "30ml gin, 22.5ml Punt e Mes, 22.5ml Campari, 7.5ml white crème de cacao, 6 drops chocolate bitters.",
+          "id": "coffee-negroni",
+          "name": "Coffee Negroni (Mr Black)",
+          "description": "30ml gin, 30ml sweet vermouth, 30ml Mr Black coffee liqueur.",
           "base": "gin",
           "tags": [
             "dessert"
-          ],
-          "source": {
-            "name": "Difford's Guide",
-            "url": "https://www.diffordsguide.com/cocktails/recipe/5852/chocolate-negroni"
-          },
-          "strength": 7,
-          "sweetSour": 6
+          ]
         }
       ]
     },
